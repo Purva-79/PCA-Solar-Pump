@@ -405,13 +405,13 @@
               <span class="leg-item"><span class="leg-dot" style="background:#FFE082"></span>PC3</span>
             </div>
           </div>
-          <canvas id="loadingChart" height="260"></canvas>
+          <div class="chart-wrap"><canvas id="loadingChart"></canvas></div>
         </div>
         <div class="pca-chart-card">
           <div class="chart-card-header">
             <h4>Scree Plot (Elbow Analysis)</h4>
           </div>
-          <canvas id="screeChart" height="260"></canvas>
+          <div class="chart-wrap"><canvas id="screeChart"></canvas></div>
         </div>
       </div>
 
@@ -461,7 +461,7 @@
               <span class="leg-item"><span class="leg-dot anomaly-dot"></span>Anomaly</span>
             </div>
           </div>
-          <canvas id="scatter12" height="300"></canvas>
+          <div class="chart-wrap tall"><canvas id="scatter12"></canvas></div>
         </div>
 
         <!-- PC1 vs PC3 Scatter -->
@@ -469,7 +469,7 @@
           <div class="chart-card-header">
             <h4>PC1 vs PC3</h4>
           </div>
-          <canvas id="scatter13" height="260"></canvas>
+          <div class="chart-wrap short"><canvas id="scatter13"></canvas></div>
         </div>
 
         <!-- PC2 vs PC3 Scatter -->
@@ -477,7 +477,7 @@
           <div class="chart-card-header">
             <h4>PC2 vs PC3</h4>
           </div>
-          <canvas id="scatter23" height="260"></canvas>
+          <div class="chart-wrap short"><canvas id="scatter23"></canvas></div>
         </div>
       </div>
 
@@ -491,7 +491,7 @@
             <span class="leg-item"><span class="leg-dot" style="background:#FFE082"></span>PC3 Score</span>
           </div>
         </div>
-        <canvas id="pcTimeChart" height="180"></canvas>
+        <div class="chart-wrap"><canvas id="pcTimeChart"></canvas></div>
       </div>
     </div>
   </section>
@@ -567,11 +567,11 @@
         <div class="regime-charts">
           <div class="regime-dist-card">
             <h4>Regime Distribution</h4>
-            <canvas id="regimeDonut" height="220"></canvas>
+            <div class="chart-wrap"><canvas id="regimeDonut"></canvas></div>
           </div>
           <div class="regime-dist-card">
             <h4>T² Hotelling Statistic</h4>
-            <canvas id="t2Chart" height="220"></canvas>
+            <div class="chart-wrap"><canvas id="t2Chart"></canvas></div>
           </div>
         </div>
       </div>
@@ -586,7 +586,7 @@
             <span class="leg-item"><span class="leg-box" style="background:rgba(239,68,68,0.7)"></span>Anomaly</span>
           </div>
         </div>
-        <canvas id="regimeTimeline" height="140"></canvas>
+        <div class="chart-wrap strip"><canvas id="regimeTimeline"></canvas></div>
       </div>
 
       <!-- Alert Log -->
